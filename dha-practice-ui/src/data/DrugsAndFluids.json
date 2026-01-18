@@ -1,0 +1,311 @@
+[
+  {
+    "id": 1,
+    "question": "Which is the MOST commonly used first-line antibiotic for suspected early-onset neonatal sepsis?",
+    "options": ["Ceftriaxone", "Ampicillin", "Vancomycin", "Meropenem"],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "question": "Gentamicin primarily covers which type of organisms?",
+    "options": ["Gram-positive", "Gram-negative", "Anaerobes", "Fungi"],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "question": "Which drug is used to treat apnea of prematurity?",
+    "options": ["Morphine", "Caffeine citrate", "Midazolam", "Phenobarbital"],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "question": "The loading dose of caffeine citrate is usually:",
+    "options": ["5 mg/kg", "10 mg/kg", "20 mg/kg", "40 mg/kg"],
+    "answer": 2
+  },
+  {
+    "id": 5,
+    "question": "Which drug is used for medical closure of PDA?",
+    "options": ["Prostaglandin E1", "Indomethacin", "Dobutamine", "Adrenaline"],
+    "answer": 1
+  },
+  {
+    "id": 6,
+    "question": "Which medication keeps the ductus arteriosus OPEN?",
+    "options": ["Indomethacin", "Ibuprofen", "Prostaglandin E1", "Furosemide"],
+    "answer": 2
+  },
+  {
+    "id": 7,
+    "question": "Which drug is commonly used as first-line inotrope in neonatal shock?",
+    "options": ["Dobutamine", "Dopamine", "Adrenaline", "Noradrenaline"],
+    "answer": 1
+  },
+  {
+    "id": 8,
+    "question": "Which IV fluid is preferred for initial resuscitation in neonatal shock?",
+    "options": ["5% Dextrose", "Normal saline", "Ringer lactate", "Albumin"],
+    "answer": 1
+  },
+  {
+    "id": 9,
+    "question": "Initial fluid bolus dose in neonatal shock is:",
+    "options": ["5 ml/kg", "10 ml/kg", "20 ml/kg", "30 ml/kg"],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "question": "Which sign indicates fluid overload in a neonate?",
+    "options": ["Poor skin turgor", "Pulmonary edema", "Sunken fontanelle", "Low urine output"],
+    "answer": 1
+  },
+
+  {
+    "id": 11,
+    "question": "Which electrolyte abnormality is common in preterm neonates?",
+    "options": ["Hypernatremia", "Hypocalcemia", "Hyperkalemia only", "Hyperphosphatemia"],
+    "answer": 1
+  },
+  {
+    "id": 12,
+    "question": "Which drug is used to treat neonatal seizures?",
+    "options": ["Diazepam", "Phenobarbital", "Caffeine", "Morphine"],
+    "answer": 1
+  },
+  {
+    "id": 13,
+    "question": "Phenobarbital loading dose in neonates is:",
+    "options": ["5 mg/kg", "10 mg/kg", "20 mg/kg", "40 mg/kg"],
+    "answer": 2
+  },
+  {
+    "id": 14,
+    "question": "Which electrolyte imbalance causes jitteriness and seizures?",
+    "options": ["Hypernatremia", "Hypocalcemia", "Hypokalemia", "Hypermagnesemia"],
+    "answer": 1
+  },
+  {
+    "id": 15,
+    "question": "Which fluid is used for maintenance in neonates?",
+    "options": ["Normal saline", "10% dextrose", "5% dextrose", "Ringer lactate"],
+    "answer": 2
+  },
+  {
+    "id": 16,
+    "question": "Maintenance fluid requirement on day 1 of life is approximately:",
+    "options": ["20–40 ml/kg/day", "60–80 ml/kg/day", "100–120 ml/kg/day", "150 ml/kg/day"],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "question": "Which drug is used for pain management during mechanical ventilation?",
+    "options": ["Caffeine", "Morphine", "Ampicillin", "Ibuprofen"],
+    "answer": 1
+  },
+  {
+    "id": 18,
+    "question": "Which medication is contraindicated in neonates due to kernicterus risk?",
+    "options": ["Ampicillin", "Ceftriaxone", "Gentamicin", "Vancomycin"],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "question": "Which electrolyte abnormality is seen in infants of diabetic mothers?",
+    "options": ["Hypercalcemia", "Hypocalcemia", "Hypernatremia", "Hypophosphatemia"],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "question": "Which drug reduces preload in neonatal heart failure?",
+    "options": ["Dopamine", "Furosemide", "Prostaglandin", "Adrenaline"],
+    "answer": 1
+  },
+
+  {
+    "id": 21,
+    "question": "Which electrolyte imbalance causes cardiac arrhythmias?",
+    "options": ["Hypokalemia", "Hyperkalemia", "Both A and B", "Hypocalcemia only"],
+    "answer": 2
+  },
+  {
+    "id": 22,
+    "question": "Which drug is used to correct metabolic acidosis?",
+    "options": ["Normal saline", "Sodium bicarbonate", "Dextrose", "Calcium gluconate"],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "question": "Calcium gluconate is used to treat:",
+    "options": ["Hypernatremia", "Hypocalcemia", "Hypoglycemia", "Hyperkalemia"],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "question": "Which IV site complication is common in neonates?",
+    "options": ["Thrombosis", "Extravasation", "Infection only", "Hypertension"],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "question": "Which glucose level defines neonatal hypoglycemia?",
+    "options": ["<30 mg/dL", "<40 mg/dL", "<45 mg/dL", "<60 mg/dL"],
+    "answer": 2
+  },
+  {
+    "id": 26,
+    "question": "Initial management of neonatal hypoglycemia includes:",
+    "options": ["Insulin", "IV dextrose", "Fluid restriction", "Antibiotics"],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "question": "10% dextrose provides how much glucose?",
+    "options": ["5 g/100 ml", "10 g/100 ml", "20 g/100 ml", "25 g/100 ml"],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "question": "Which drug is used to treat persistent pulmonary hypertension of newborn?",
+    "options": ["Surfactant", "Inhaled nitric oxide", "Dopamine", "Furosemide"],
+    "answer": 1
+  },
+  {
+    "id": 29,
+    "question": "Which medication requires therapeutic drug monitoring in neonates?",
+    "options": ["Ampicillin", "Gentamicin", "Caffeine", "Paracetamol"],
+    "answer": 1
+  },
+  {
+    "id": 30,
+    "question": "Which adverse effect is associated with gentamicin?",
+    "options": ["Hepatotoxicity", "Nephrotoxicity", "Cardiotoxicity", "Hypoglycemia"],
+    "answer": 1
+  },
+
+  {
+    "id": 31,
+    "question": "Which vitamin is routinely given to prevent hemorrhagic disease of newborn?",
+    "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+    "answer": 3
+  },
+  {
+    "id": 32,
+    "question": "Which drug is used to treat neonatal hypotension refractory to fluids?",
+    "options": ["Dopamine", "Furosemide", "Ibuprofen", "Caffeine"],
+    "answer": 0
+  },
+  {
+    "id": 33,
+    "question": "Which electrolyte imbalance causes muscle weakness?",
+    "options": ["Hyperkalemia", "Hypokalemia", "Hypernatremia", "Hypercalcemia"],
+    "answer": 1
+  },
+  {
+    "id": 34,
+    "question": "Which IV fluid contains no electrolytes?",
+    "options": ["Normal saline", "Ringer lactate", "5% dextrose", "Plasma-Lyte"],
+    "answer": 2
+  },
+  {
+    "id": 35,
+    "question": "Which drug is used for sedation in ventilated neonates?",
+    "options": ["Morphine", "Caffeine", "Ampicillin", "Calcium gluconate"],
+    "answer": 0
+  },
+  {
+    "id": 36,
+    "question": "Which electrolyte is essential for cardiac muscle contraction?",
+    "options": ["Sodium", "Potassium", "Calcium", "Chloride"],
+    "answer": 2
+  },
+  {
+    "id": 37,
+    "question": "Which drug should be infused slowly to avoid arrhythmia?",
+    "options": ["Calcium gluconate", "Dopamine", "Ampicillin", "Paracetamol"],
+    "answer": 0
+  },
+  {
+    "id": 38,
+    "question": "Which calculation is used for fluid requirement?",
+    "options": ["ml/kg/day", "mg/kg/day", "IU/kg/day", "drops/min"],
+    "answer": 0
+  },
+  {
+    "id": 39,
+    "question": "Which drug is hepatotoxic in overdose?",
+    "options": ["Paracetamol", "Ibuprofen", "Ampicillin", "Gentamicin"],
+    "answer": 0
+  },
+  {
+    "id": 40,
+    "question": "Which electrolyte abnormality causes tetany?",
+    "options": ["Hypernatremia", "Hypocalcemia", "Hyperkalemia", "Hypermagnesemia"],
+    "answer": 1
+  },
+
+  {
+    "id": 41,
+    "question": "Which IV medication should NOT be given as a bolus in neonates?",
+    "options": ["Calcium gluconate", "Vitamin K", "Normal saline", "Dextrose"],
+    "answer": 0
+  },
+  {
+    "id": 42,
+    "question": "Which parameter is MOST important when calculating drug dose?",
+    "options": ["Age", "Weight", "Gender", "Length"],
+    "answer": 1
+  },
+  {
+    "id": 43,
+    "question": "Which electrolyte imbalance causes ECG changes?",
+    "options": ["Hypokalemia", "Hyperkalemia", "Both", "Neither"],
+    "answer": 2
+  },
+  {
+    "id": 44,
+    "question": "Which drug is used to treat neonatal pain post-surgery?",
+    "options": ["Caffeine", "Morphine", "Ibuprofen", "Ampicillin"],
+    "answer": 1
+  },
+  {
+    "id": 45,
+    "question": "Which calculation determines glucose infusion rate?",
+    "options": ["mg/kg/min", "ml/kg/day", "IU/kg/hr", "drops/min"],
+    "answer": 0
+  },
+  {
+    "id": 46,
+    "question": "Which fluid abnormality increases risk of IVH?",
+    "options": ["Rapid fluid boluses", "Fluid restriction", "Stable fluids", "Maintenance fluids"],
+    "answer": 0
+  },
+  {
+    "id": 47,
+    "question": "Which drug is nephrotoxic?",
+    "options": ["Gentamicin", "Paracetamol", "Ampicillin", "Vitamin K"],
+    "answer": 0
+  },
+  {
+    "id": 48,
+    "question": "Which drug requires serum level monitoring?",
+    "options": ["Gentamicin", "Ampicillin", "Vitamin K", "Dextrose"],
+    "answer": 0
+  },
+  {
+    "id": 49,
+    "question": "Which electrolyte abnormality causes hypotonia?",
+    "options": ["Hypercalcemia", "Hypocalcemia", "Hypernatremia", "Hyperkalemia"],
+    "answer": 0
+  },
+  {
+    "id": 50,
+    "question": "The PRIMARY goal of drug and fluid therapy in NICU is to:",
+    "options": [
+      "Normalize lab values",
+      "Maintain physiological stability safely",
+      "Reduce hospital stay",
+      "Avoid IV therapy"
+    ],
+    "answer": 1
+  }
+]

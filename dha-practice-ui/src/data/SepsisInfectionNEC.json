@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "question": "Which is the MOST common cause of early-onset neonatal sepsis?",
+    "options": ["E. coli", "Group B Streptococcus", "Staphylococcus aureus", "Klebsiella"],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "question": "Early-onset neonatal sepsis usually presents within:",
+    "options": ["24 hours", "72 hours", "7 days", "28 days"],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "question": "Late-onset neonatal sepsis is MOST commonly associated with:",
+    "options": ["Maternal infection", "NICU stay and invasive devices", "Birth asphyxia", "Congenital anomalies"],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "question": "Which neonate is MOST at risk for sepsis?",
+    "options": ["Healthy term neonate", "Preterm neonate", "Post-term neonate", "Macrosomic neonate"],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "question": "The MOST reliable test to confirm neonatal sepsis is:",
+    "options": ["CBC", "CRP", "Blood culture", "Chest X-ray"],
+    "answer": 2
+  },
+  {
+    "id": 6,
+    "question": "Which clinical sign is an EARLY indicator of neonatal sepsis?",
+    "options": ["Hypotension", "Temperature instability", "Seizures", "Bulging fontanelle"],
+    "answer": 1
+  },
+  {
+    "id": 7,
+    "question": "Which maternal risk factor increases the risk of neonatal sepsis?",
+    "options": ["Short labor", "Prolonged rupture of membranes", "Elective cesarean section", "Adequate antenatal care"],
+    "answer": 1
+  },
+  {
+    "id": 8,
+    "question": "Which antibiotic combination is commonly used for empirical treatment of early-onset sepsis?",
+    "options": ["Ampicillin + Gentamicin", "Vancomycin + Meropenem", "Ceftriaxone + Amikacin", "Penicillin alone"],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "question": "Which laboratory finding supports neonatal sepsis?",
+    "options": ["Normal CRP", "Elevated CRP", "High hemoglobin", "Normal platelet count"],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "question": "Which sign suggests septic shock in a neonate?",
+    "options": ["Warm extremities", "Delayed capillary refill", "Normal urine output", "Stable heart rate"],
+    "answer": 1
+  },
+  {
+    "id": 11,
+    "question": "Which neonate requires immediate sepsis evaluation?",
+    "options": ["Stable term neonate", "Neonate with lethargy and poor feeding", "Neonate feeding well", "Neonate with physiological jaundice"],
+    "answer": 1
+  },
+  {
+    "id": 12,
+    "question": "Which is the MOST common organism causing late-onset sepsis?",
+    "options": ["Group B Streptococcus", "Coagulase-negative Staphylococci", "Listeria", "E. coli"],
+    "answer": 1
+  },
+  {
+    "id": 13,
+    "question": "Which sign indicates worsening neonatal sepsis?",
+    "options": ["Improved feeding", "Increasing apnea", "Stable vitals", "Normal urine output"],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "question": "Which investigation helps assess severity of sepsis?",
+    "options": ["Serum lactate", "Hemoglobin", "Chest X-ray", "Electrolytes"],
+    "answer": 0
+  },
+  {
+    "id": 15,
+    "question": "Which complication is MOST associated with severe neonatal sepsis?",
+    "options": ["Hypoglycemia", "Disseminated intravascular coagulation", "Jaundice", "Anemia"],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "question": "Which sign suggests meningitis in a neonate?",
+    "options": ["Poor feeding", "Bulging fontanelle", "Jaundice", "Acrocyanosis"],
+    "answer": 1
+  },
+  {
+    "id": 17,
+    "question": "Lumbar puncture is indicated in neonatal sepsis when:",
+    "options": ["Blood culture is negative", "There are signs of meningitis", "CRP is normal", "Neonate is stable"],
+    "answer": 1
+  },
+  {
+    "id": 18,
+    "question": "Which neonate is MOST at risk for fungal sepsis?",
+    "options": ["Term neonate", "Very low birth weight neonate", "Post-term neonate", "Neonate on room air"],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "question": "Which organism commonly causes fungal sepsis in NICU?",
+    "options": ["Candida", "E. coli", "GBS", "Klebsiella"],
+    "answer": 0
+  },
+  {
+    "id": 20,
+    "question": "Which intervention is MOST important in preventing NICU infections?",
+    "options": ["Antibiotic prophylaxis", "Hand hygiene", "Visitor restriction only", "Glove use alone"],
+    "answer": 1
+  },
+
+  {
+    "id": 21,
+    "question": "Necrotizing enterocolitis (NEC) MOST commonly occurs in:",
+    "options": ["Term neonates", "Preterm neonates", "Post-term neonates", "Macrosomic neonates"],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "question": "The MOST common presenting sign of NEC is:",
+    "options": ["Jaundice", "Abdominal distension", "Vomiting", "Constipation"],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "question": "Which feeding increases the risk of NEC?",
+    "options": ["Breast milk", "Formula feeding", "Trophic feeds", "Minimal enteral feeding"],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "question": "Which radiological finding is CLASSIC for NEC?",
+    "options": ["Dilated loops only", "Pneumatosis intestinalis", "Pleural effusion", "Air bronchograms"],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "question": "Which clinical sign suggests perforated NEC?",
+    "options": ["Abdominal distension", "Pneumoperitoneum", "Feeding intolerance", "Lethargy"],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "question": "The FIRST step in managing suspected NEC is:",
+    "options": ["Start feeds", "Stop enteral feeds", "Give laxatives", "Immediate surgery"],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "question": "Which antibiotic coverage is recommended in NEC?",
+    "options": ["Gram-positive only", "Broad-spectrum including anaerobes", "Antifungal only", "No antibiotics"],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "question": "Which sign indicates worsening NEC?",
+    "options": ["Stable abdomen", "Abdominal wall erythema", "Normal stool", "Improved feeding"],
+    "answer": 1
+  },
+  {
+    "id": 29,
+    "question": "Which complication is associated with NEC?",
+    "options": ["Short bowel syndrome", "Hypoglycemia", "ROP", "IVH"],
+    "answer": 0
+  },
+  {
+    "id": 30,
+    "question": "Which neonate is MOST at risk for NEC?",
+    "options": ["Term neonate", "Preterm neonate on formula feeds", "Post-term neonate", "Macrosomic neonate"],
+    "answer": 1
+  },
+
+  {
+    "id": 31,
+    "question": "Which lab abnormality is common in severe sepsis?",
+    "options": ["Normal platelets", "Thrombocytopenia", "High hemoglobin", "Normal lactate"],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "question": "Which sign suggests disseminated intravascular coagulation (DIC)?",
+    "options": ["Normal bleeding time", "Bleeding from puncture sites", "Normal INR", "Polycythemia"],
+    "answer": 1
+  },
+  {
+    "id": 33,
+    "question": "Which neonate requires antifungal therapy?",
+    "options": ["Stable term neonate", "VLBW neonate with persistent sepsis", "Neonate feeding well", "Post-term neonate"],
+    "answer": 1
+  },
+  {
+    "id": 34,
+    "question": "Which intervention reduces NEC incidence?",
+    "options": ["Formula feeding", "Breast milk feeding", "Rapid feed advancement", "Early weaning"],
+    "answer": 1
+  },
+  {
+    "id": 35,
+    "question": "Which clinical sign suggests late-onset sepsis?",
+    "options": ["Respiratory distress at birth", "Sudden deterioration after day 5", "Meconium aspiration", "Birth asphyxia"],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "question": "Which investigation is MOST useful to monitor response to sepsis treatment?",
+    "options": ["Serial CRP", "Hemoglobin", "Chest X-ray", "Electrolytes"],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "question": "Which sign indicates improvement in sepsis?",
+    "options": ["Improved feeding and activity", "Persistent apnea", "Rising lactate", "Worsening acidosis"],
+    "answer": 0
+  },
+  {
+    "id": 38,
+    "question": "Which neonate should be screened for NEC?",
+    "options": ["All term neonates", "Preterm neonates on enteral feeds", "Post-term neonates", "Macrosomic neonates"],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "question": "Which intervention is MOST important in septic shock?",
+    "options": ["Early antibiotics", "Fluid resuscitation and perfusion support", "Delay treatment", "Restrict fluids"],
+    "answer": 1
+  },
+  {
+    "id": 40,
+    "question": "Which sign suggests gut ischemia in NEC?",
+    "options": ["Normal stool", "Blood in stool", "Good feeding", "Normal abdomen"],
+    "answer": 1
+  },
+
+  {
+    "id": 41,
+    "question": "Which organism is associated with severe NEC outbreaks?",
+    "options": ["E. coli", "Clostridium species", "GBS", "Staphylococcus"],
+    "answer": 1
+  },
+  {
+    "id": 42,
+    "question": "Which neonate requires surgical consultation in NEC?",
+    "options": ["Feeding intolerance only", "Pneumoperitoneum", "Mild abdominal distension", "Stable vitals"],
+    "answer": 1
+  },
+  {
+    "id": 43,
+    "question": "Which sign suggests worsening septic shock?",
+    "options": ["Improved perfusion", "Persistent metabolic acidosis", "Normal urine output", "Warm extremities"],
+    "answer": 1
+  },
+  {
+    "id": 44,
+    "question": "Which preventive measure reduces late-onset sepsis?",
+    "options": ["Strict hand hygiene", "Prolonged antibiotics", "Early discharge", "Visitor increase"],
+    "answer": 0
+  },
+  {
+    "id": 45,
+    "question": "Which neonate is MOST vulnerable to NEC-related perforation?",
+    "options": ["Term neonate", "Extremely low birth weight neonate", "Post-term neonate", "Macrosomic neonate"],
+    "answer": 1
+  },
+  {
+    "id": 46,
+    "question": "Which clinical sign suggests systemic infection in NEC?",
+    "options": ["Stable vitals", "Temperature instability", "Normal feeding", "Good perfusion"],
+    "answer": 1
+  },
+  {
+    "id": 47,
+    "question": "Which intervention helps prevent bacterial translocation in NEC?",
+    "options": ["Early enteral feeds", "Gut rest and antibiotics", "Formula feeding", "Rapid feeding"],
+    "answer": 1
+  },
+  {
+    "id": 48,
+    "question": "Which neonate requires blood culture repeat?",
+    "options": ["Improving neonate", "Persistent clinical sepsis", "Normal CRP", "Feeding well"],
+    "answer": 1
+  },
+  {
+    "id": 49,
+    "question": "Which sign suggests resolution of NEC?",
+    "options": ["Reduced abdominal distension", "Persistent pneumatosis", "Worsening acidosis", "Feeding intolerance"],
+    "answer": 0
+  },
+  {
+    "id": 50,
+    "question": "The PRIMARY goal in managing neonatal sepsis and NEC is to:",
+    "options": [
+      "Normalize lab values",
+      "Prevent progression to shock and organ failure",
+      "Reduce hospital stay",
+      "Avoid antibiotics"
+    ],
+    "answer": 1
+  }
+]

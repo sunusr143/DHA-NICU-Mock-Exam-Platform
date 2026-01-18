@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f5;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.exam-box, .result-box {
+  background: white;
+  padding: 25px;
+  border-radius: 6px;
+}
+
+.option {
+  display: block;
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+}

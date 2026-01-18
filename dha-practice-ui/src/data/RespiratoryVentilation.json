@@ -1,0 +1,1654 @@
+[
+  {
+    "id": 1,
+    "question": "A preterm neonate develops grunting, nasal flaring, and chest retractions shortly after birth. The MOST likely diagnosis is:",
+    "options": [
+      "Transient tachypnea of newborn",
+      "Respiratory distress syndrome",
+      "Meconium aspiration syndrome",
+      "Persistent pulmonary hypertension"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "question": "The primary cause of respiratory distress syndrome (RDS) in preterm neonates is:",
+    "options": [
+      "Pulmonary infection",
+      "Surfactant deficiency",
+      "Airway obstruction",
+      "Congenital lung anomaly"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "question": "Which clinical sign is MOST characteristic of respiratory distress in neonates?",
+    "options": [
+      "Bradypnea",
+      "Chest retractions",
+      "Hypothermia",
+      "Poor feeding"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "question": "Normal respiratory rate for a neonate is:",
+    "options": [
+      "20–30 /min",
+      "30–60 /min",
+      "60–90 /min",
+      "90–120 /min"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "question": "Grunting in a neonate helps to:",
+    "options": [
+      "Clear secretions",
+      "Maintain functional residual capacity",
+      "Reduce oxygen consumption",
+      "Prevent aspiration"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 6,
+    "question": "Which oxygen saturation range is targeted in preterm neonates to reduce the risk of ROP?",
+    "options": [
+      "80–85%",
+      "85–89%",
+      "90–95%",
+      "96–100%"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 7,
+    "question": "The FIRST-line respiratory support for mild respiratory distress in preterm neonates is:",
+    "options": [
+      "Mechanical ventilation",
+      "CPAP",
+      "High-flow oxygen",
+      "Bag and mask ventilation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 8,
+    "question": "Continuous Positive Airway Pressure (CPAP) works primarily by:",
+    "options": [
+      "Increasing respiratory rate",
+      "Preventing alveolar collapse",
+      "Reducing CO₂ production",
+      "Improving cardiac output"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 9,
+    "question": "Which neonate is MOST likely to require surfactant therapy?",
+    "options": [
+      "Term neonate with TTN",
+      "Preterm neonate with RDS",
+      "Neonate with pneumonia",
+      "Post-term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "question": "Which sign indicates worsening respiratory distress in a neonate?",
+    "options": [
+      "Tachypnea",
+      "Grunting",
+      "Apnea",
+      "Nasal flaring"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 11,
+    "question": "Apnea of prematurity is defined as cessation of breathing lasting more than:",
+    "options": [
+      "5 seconds",
+      "10 seconds",
+      "20 seconds",
+      "30 seconds"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 12,
+    "question": "Which drug is MOST commonly used to treat apnea of prematurity?",
+    "options": [
+      "Morphine",
+      "Caffeine citrate",
+      "Dopamine",
+      "Phenobarbital"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 13,
+    "question": "Which assessment finding suggests neonatal respiratory fatigue?",
+    "options": [
+      "Tachypnea",
+      "Bradypnea",
+      "Nasal flaring",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "question": "A neonate on CPAP develops abdominal distension. This is MOST likely due to:",
+    "options": [
+      "NEC",
+      "Gastric air insufflation",
+      "Sepsis",
+      "Fluid overload"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 15,
+    "question": "Which condition is MOST commonly associated with meconium aspiration syndrome?",
+    "options": [
+      "Preterm birth",
+      "Post-term birth",
+      "Elective cesarean section",
+      "Low birth weight"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "question": "A neonate with meconium aspiration syndrome is at highest risk for:",
+    "options": [
+      "Pulmonary hypertension",
+      "Hypoglycemia",
+      "Intraventricular hemorrhage",
+      "Hypothermia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "question": "Persistent pulmonary hypertension of the newborn (PPHN) results from:",
+    "options": [
+      "Failure of fetal circulation to transition",
+      "Surfactant deficiency",
+      "Airway obstruction",
+      "Fluid overload"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "question": "Which clinical sign is MOST suggestive of PPHN?",
+    "options": [
+      "Improved oxygenation with oxygen",
+      "Cyanosis unresponsive to oxygen",
+      "Tachypnea only",
+      "Mild chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "question": "Which investigation is MOST useful to confirm PPHN?",
+    "options": [
+      "Chest X-ray",
+      "Echocardiography",
+      "ABG",
+      "Pulse oximetry"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "question": "Which ventilatory strategy helps reduce lung injury in preterm neonates?",
+    "options": [
+      "High tidal volumes",
+      "Permissive hypercapnia",
+      "High oxygen concentration",
+      "Frequent suctioning"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 21,
+    "question": "Bronchopulmonary dysplasia (BPD) is MOST commonly associated with:",
+    "options": [
+      "Short-term oxygen therapy",
+      "Prolonged mechanical ventilation",
+      "Term neonates",
+      "Low oxygen exposure"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "question": "Which sign indicates air leak syndrome in a ventilated neonate?",
+    "options": [
+      "Improved oxygenation",
+      "Sudden deterioration and asymmetrical chest movement",
+      "Decreased heart rate",
+      "Increased urine output"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "question": "The MOST common air leak in neonates is:",
+    "options": [
+      "Pneumomediastinum",
+      "Pneumothorax",
+      "Pulmonary interstitial emphysema",
+      "Pleural effusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "question": "Which intervention is FIRST-line management of neonatal pneumothorax with respiratory compromise?",
+    "options": [
+      "Observation only",
+      "Needle aspiration",
+      "Chest tube insertion",
+      "Increase ventilator pressure"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "question": "Which position helps improve oxygenation in neonates with respiratory distress?",
+    "options": [
+      "Supine",
+      "Prone",
+      "Trendelenburg",
+      "Sitting"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "question": "Which finding suggests worsening ventilatory failure?",
+    "options": [
+      "Rising PaCO₂",
+      "Improved SpO₂",
+      "Stable respiratory rate",
+      "Normal chest movement"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 27,
+    "question": "Which ventilator parameter primarily affects oxygenation?",
+    "options": [
+      "Respiratory rate",
+      "FiO₂",
+      "Inspiratory time",
+      "PEEP"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "question": "Which ventilator setting helps prevent alveolar collapse?",
+    "options": [
+      "Respiratory rate",
+      "PEEP",
+      "Tidal volume",
+      "Inspiratory flow"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 29,
+    "question": "Which ABG finding indicates respiratory acidosis?",
+    "options": [
+      "Low PaCO₂",
+      "High PaCO₂",
+      "High pH",
+      "High HCO₃"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 30,
+    "question": "Which neonate is MOST at risk for apnea of prematurity?",
+    "options": [
+      "36 weeks gestation",
+      "34 weeks gestation",
+      "28 weeks gestation",
+      "40 weeks gestation"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 31,
+    "question": "Which nursing intervention helps reduce oxygen consumption in neonates with respiratory distress?",
+    "options": [
+      "Cold environment",
+      "Minimal handling",
+      "Frequent suctioning",
+      "Bright lighting"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "question": "Which complication is associated with prolonged oxygen therapy?",
+    "options": [
+      "ROP",
+      "Hypoglycemia",
+      "NEC",
+      "IVH"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 33,
+    "question": "Which assessment finding suggests readiness for weaning from ventilator?",
+    "options": [
+      "High oxygen requirement",
+      "Stable ABGs",
+      "Frequent apnea",
+      "Poor chest movement"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 34,
+    "question": "Which sign suggests extubation failure?",
+    "options": [
+      "Stable oxygen saturation",
+      "Increased work of breathing",
+      "Normal respiratory rate",
+      "Good feeding"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 35,
+    "question": "Which neonate requires immediate intubation?",
+    "options": [
+      "Mild tachypnea",
+      "Apnea with bradycardia",
+      "Nasal flaring",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "question": "Which sign indicates effective CPAP therapy?",
+    "options": [
+      "Decreased retractions",
+      "Increased oxygen requirement",
+      "Worsening apnea",
+      "Abdominal distension"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "question": "Which investigation helps assess lung expansion in ventilated neonates?",
+    "options": [
+      "Chest X-ray",
+      "ABG",
+      "Echocardiography",
+      "Pulse oximetry"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 38,
+    "question": "Which finding suggests surfactant deficiency?",
+    "options": [
+      "Hyperinflated lungs",
+      "Ground-glass appearance on X-ray",
+      "Clear lung fields",
+      "Pleural effusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "question": "Which complication is MOST associated with mechanical ventilation?",
+    "options": [
+      "Hypoglycemia",
+      "Ventilator-associated pneumonia",
+      "Polycythemia",
+      "Hyperthermia"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 40,
+    "question": "Which ventilatory mode delivers preset pressure rather than volume?",
+    "options": [
+      "Volume-controlled ventilation",
+      "Pressure-controlled ventilation",
+      "SIMV",
+      "High-frequency ventilation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 41,
+    "question": "High-frequency ventilation primarily improves oxygenation by:",
+    "options": [
+      "Large tidal volumes",
+      "Maintaining constant mean airway pressure",
+      "Increasing respiratory rate only",
+      "Reducing FiO₂"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 42,
+    "question": "Which neonate benefits MOST from prone positioning?",
+    "options": [
+      "Neonate with respiratory distress",
+      "Neonate with hypoglycemia",
+      "Neonate with jaundice",
+      "Neonate with sepsis"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 43,
+    "question": "Which sign indicates worsening oxygenation?",
+    "options": [
+      "Improved SpO₂",
+      "Increasing FiO₂ requirement",
+      "Stable respiratory rate",
+      "Good perfusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 44,
+    "question": "Which ABG change indicates respiratory alkalosis?",
+    "options": [
+      "Low PaCO₂",
+      "High PaCO₂",
+      "Low pH",
+      "High HCO₃"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 45,
+    "question": "Which neonate is MOST likely to develop BPD?",
+    "options": [
+      "Term neonate",
+      "Preterm neonate requiring prolonged ventilation",
+      "Post-term neonate",
+      "Healthy late preterm neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 46,
+    "question": "Which intervention reduces ventilator-induced lung injury?",
+    "options": [
+      "High tidal volumes",
+      "Gentle ventilation strategies",
+      "High FiO₂",
+      "Frequent suctioning"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 47,
+    "question": "Which finding suggests neonatal respiratory failure?",
+    "options": [
+      "Tachypnea",
+      "Grunting",
+      "Apnea",
+      "Nasal flaring"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 48,
+    "question": "Which sign indicates effective oxygen therapy?",
+    "options": [
+      "Central cyanosis",
+      "Pink mucous membranes",
+      "Grunting",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 49,
+    "question": "Which complication is associated with CPAP therapy?",
+    "options": [
+      "Gastric distension",
+      "Hypoglycemia",
+      "IVH",
+      "Anemia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 50,
+    "question": "The PRIMARY goal of respiratory support in NICU is to:",
+    "options": [
+      "Normalize chest X-ray",
+      "Ensure adequate gas exchange with minimal lung injury",
+      "Reduce length of stay",
+      "Avoid intubation at all costs"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 51,
+    "question": "Which clinical sign indicates failure of non-invasive respiratory support in a neonate?",
+    "options": [
+      "Stable oxygen saturation",
+      "Increasing apnea episodes",
+      "Mild tachypnea",
+      "Good chest expansion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 52,
+    "question": "A rising PaCO₂ on ABG primarily indicates:",
+    "options": [
+      "Improved ventilation",
+      "Ventilatory failure",
+      "Metabolic alkalosis",
+      "Improved lung compliance"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 53,
+    "question": "Which ventilator parameter MOST influences carbon dioxide elimination?",
+    "options": [
+      "FiO₂",
+      "Respiratory rate",
+      "PEEP",
+      "Inspiratory time"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 54,
+    "question": "Which ABG pattern indicates respiratory acidosis?",
+    "options": [
+      "High pH, low PaCO₂",
+      "Low pH, high PaCO₂",
+      "Low pH, low PaCO₂",
+      "High pH, high PaCO₂"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 55,
+    "question": "A neonate on mechanical ventilation suddenly deteriorates with asymmetrical chest movement. The MOST likely cause is:",
+    "options": [
+      "Endotracheal tube blockage",
+      "Pneumothorax",
+      "Sepsis",
+      "Pulmonary edema"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 56,
+    "question": "Which intervention is MOST appropriate for a tension pneumothorax in a neonate?",
+    "options": [
+      "Increase FiO₂",
+      "Immediate needle decompression",
+      "Chest physiotherapy",
+      "Observation only"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 57,
+    "question": "Which clinical sign suggests worsening bronchopulmonary dysplasia (BPD)?",
+    "options": [
+      "Decreasing oxygen requirement",
+      "Persistent oxygen dependency",
+      "Normal ABGs",
+      "Improved lung compliance"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 58,
+    "question": "Which factor MOST contributes to ventilator-associated lung injury?",
+    "options": [
+      "Low tidal volume",
+      "High airway pressures",
+      "Minimal handling",
+      "Gentle ventilation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 59,
+    "question": "Which intervention helps reduce ventilator-associated pneumonia?",
+    "options": [
+      "Frequent reintubation",
+      "Strict hand hygiene",
+      "Prolonged sedation",
+      "High FiO₂"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 60,
+    "question": "Which sign indicates readiness to wean from CPAP?",
+    "options": [
+      "Increasing oxygen need",
+      "Stable respiratory effort",
+      "Frequent apnea",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 61,
+    "question": "Which complication is MOST commonly associated with prolonged intubation?",
+    "options": [
+      "Subglottic stenosis",
+      "Hypoglycemia",
+      "Hyperbilirubinemia",
+      "Polycythemia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 62,
+    "question": "Which neonate is MOST likely to require mechanical ventilation?",
+    "options": [
+      "Mild TTN",
+      "Severe RDS with apnea",
+      "Stable preterm neonate",
+      "Neonate with mild nasal flaring"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 63,
+    "question": "Which sign indicates accidental extubation?",
+    "options": [
+      "Stable oxygen saturation",
+      "Sudden desaturation and absence of breath sounds",
+      "Improved chest movement",
+      "Normal ABGs"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 64,
+    "question": "Which ventilator mode allows spontaneous breathing between mandatory breaths?",
+    "options": [
+      "Assist-control",
+      "SIMV",
+      "Pressure control",
+      "High-frequency ventilation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 65,
+    "question": "Which sign suggests ineffective ventilation?",
+    "options": [
+      "Rising PaCO₂",
+      "Stable oxygen saturation",
+      "Normal chest expansion",
+      "Adequate tidal volumes"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 66,
+    "question": "Which clinical feature differentiates TTN from RDS?",
+    "options": [
+      "Grunting",
+      "Rapid resolution of symptoms",
+      "Chest retractions",
+      "Tachypnea"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 67,
+    "question": "Which chest X-ray finding is typical of RDS?",
+    "options": [
+      "Hyperinflated lungs",
+      "Ground-glass appearance",
+      "Clear lung fields",
+      "Pleural effusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 68,
+    "question": "Which oxygen delivery method provides the MOST precise FiO₂?",
+    "options": [
+      "Nasal cannula",
+      "Oxygen hood",
+      "Mechanical ventilator",
+      "Blow-by oxygen"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 69,
+    "question": "Which intervention reduces the risk of retinopathy of prematurity (ROP)?",
+    "options": [
+      "High oxygen saturation targets",
+      "Controlled oxygen therapy",
+      "Frequent blood sampling",
+      "Prolonged ventilation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 70,
+    "question": "Which finding indicates effective ventilation?",
+    "options": [
+      "Normal PaCO₂",
+      "Rising PaCO₂",
+      "Increasing oxygen requirement",
+      "Frequent apnea"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 71,
+    "question": "Which neonate is MOST at risk for respiratory failure?",
+    "options": [
+      "Late preterm neonate",
+      "Very low birth weight neonate",
+      "Healthy term neonate",
+      "Post-term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 72,
+    "question": "Which sign suggests worsening PPHN?",
+    "options": [
+      "Improved oxygenation",
+      "Persistent cyanosis despite oxygen",
+      "Stable ABGs",
+      "Normal echocardiography"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 73,
+    "question": "Which medication is used to manage severe PPHN?",
+    "options": [
+      "Caffeine",
+      "Inhaled nitric oxide",
+      "Dopamine",
+      "Surfactant"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 74,
+    "question": "Which ventilator strategy minimizes lung injury?",
+    "options": [
+      "High tidal volume ventilation",
+      "Gentle ventilation with low pressures",
+      "High FiO₂",
+      "Rapid respiratory rates"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 75,
+    "question": "Which sign indicates neonatal respiratory exhaustion?",
+    "options": [
+      "Tachypnea",
+      "Bradypnea",
+      "Nasal flaring",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 76,
+    "question": "Which complication is associated with high PEEP?",
+    "options": [
+      "Decreased cardiac output",
+      "Improved venous return",
+      "Hypoglycemia",
+      "Polycythemia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 77,
+    "question": "Which assessment finding suggests readiness for extubation?",
+    "options": [
+      "Stable ABGs on minimal settings",
+      "Frequent apnea",
+      "High oxygen requirement",
+      "Poor chest movement"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 78,
+    "question": "Which neonate benefits MOST from high-frequency ventilation?",
+    "options": [
+      "Mild TTN",
+      "Severe RDS unresponsive to conventional ventilation",
+      "Stable preterm neonate",
+      "Post-term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 79,
+    "question": "Which intervention helps prevent atelectasis?",
+    "options": [
+      "Low PEEP",
+      "Adequate PEEP",
+      "Low FiO₂",
+      "Short inspiratory time"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 80,
+    "question": "Which clinical sign indicates worsening ventilation-perfusion mismatch?",
+    "options": [
+      "Stable oxygen saturation",
+      "Increasing oxygen requirement",
+      "Normal PaCO₂",
+      "Good perfusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 81,
+    "question": "Which neonate requires immediate respiratory intervention?",
+    "options": [
+      "Mild tachypnea",
+      "Apnea with bradycardia",
+      "Nasal flaring",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 82,
+    "question": "Which ventilator parameter affects mean airway pressure the MOST?",
+    "options": [
+      "Respiratory rate",
+      "PEEP",
+      "FiO₂",
+      "Inspiratory flow"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 83,
+    "question": "Which ABG change suggests improvement in ventilation?",
+    "options": [
+      "Decreasing PaCO₂",
+      "Rising PaCO₂",
+      "Decreasing pH",
+      "Increasing oxygen requirement"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 84,
+    "question": "Which complication is associated with prolonged CPAP use?",
+    "options": [
+      "Nasal septal injury",
+      "Hypoglycemia",
+      "Polycythemia",
+      "IVH"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 85,
+    "question": "Which finding suggests ineffective oxygen therapy?",
+    "options": [
+      "Persistent central cyanosis",
+      "Pink mucous membranes",
+      "Normal SpO₂",
+      "Improved perfusion"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 86,
+    "question": "Which neonate is MOST likely to benefit from surfactant retreatment?",
+    "options": [
+      "Improving RDS",
+      "Persistent RDS with high oxygen needs",
+      "TTN",
+      "Meconium aspiration"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 87,
+    "question": "Which sign indicates ventilator synchrony?",
+    "options": [
+      "Minimal chest movement",
+      "Stable vital signs",
+      "Frequent desaturation",
+      "Agitation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 88,
+    "question": "Which nursing intervention helps maintain airway patency?",
+    "options": [
+      "Frequent deep suctioning",
+      "Proper head positioning",
+      "Over-sedation",
+      "High oxygen concentration"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 89,
+    "question": "Which clinical sign suggests respiratory improvement?",
+    "options": [
+      "Reduced retractions",
+      "Increasing oxygen requirement",
+      "Frequent apnea",
+      "Rising PaCO₂"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 90,
+    "question": "Which neonate should be closely monitored for air leak syndrome?",
+    "options": [
+      "Neonate on high ventilator pressures",
+      "Neonate on room air",
+      "Stable preterm neonate",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 91,
+    "question": "Which sign indicates ventilator-associated pneumonia?",
+    "options": [
+      "Improved oxygenation",
+      "New infiltrates on chest X-ray with clinical deterioration",
+      "Stable ABGs",
+      "Normal temperature"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 92,
+    "question": "Which intervention helps prevent barotrauma?",
+    "options": [
+      "High peak pressures",
+      "Gentle ventilation strategies",
+      "High FiO₂",
+      "Frequent suctioning"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 93,
+    "question": "Which neonate is MOST at risk for respiratory collapse?",
+    "options": [
+      "Term neonate",
+      "Very preterm neonate",
+      "Healthy late preterm neonate",
+      "Post-term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 94,
+    "question": "Which sign suggests worsening respiratory acidosis?",
+    "options": [
+      "Decreasing PaCO₂",
+      "Increasing PaCO₂",
+      "Improving pH",
+      "Stable ABGs"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 95,
+    "question": "Which ventilator setting helps improve oxygenation without increasing FiO₂?",
+    "options": [
+      "Increase respiratory rate",
+      "Increase PEEP",
+      "Decrease inspiratory time",
+      "Decrease tidal volume"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 96,
+    "question": "Which clinical sign suggests successful extubation?",
+    "options": [
+      "Stable oxygen saturation on minimal support",
+      "Frequent apnea",
+      "Severe retractions",
+      "Rising PaCO₂"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 97,
+    "question": "Which neonate requires immediate reintubation?",
+    "options": [
+      "Mild tachypnea",
+      "Apnea with desaturation",
+      "Nasal flaring",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 98,
+    "question": "Which intervention helps prevent oxygen toxicity?",
+    "options": [
+      "High oxygen targets",
+      "Using lowest effective FiO₂",
+      "Prolonged oxygen therapy",
+      "Avoiding pulse oximetry"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 99,
+    "question": "Which assessment finding indicates adequate gas exchange?",
+    "options": [
+      "Normal ABGs",
+      "Persistent cyanosis",
+      "Frequent apnea",
+      "High oxygen requirement"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 100,
+    "question": "The PRIMARY goal of ventilation in NICU is to:",
+    "options": [
+      "Normalize chest X-ray",
+      "Ensure adequate gas exchange with minimal lung injury",
+      "Reduce NICU stay",
+      "Avoid oxygen therapy"
+    ],
+    "answer": 1
+  },
+  
+  {
+    "id": 101,
+    "question": "Which clinical sign indicates impending respiratory failure in a neonate?",
+    "options": [
+      "Persistent tachypnea",
+      "Bradypnea with poor chest movement",
+      "Mild nasal flaring",
+      "Stable oxygen saturation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 102,
+    "question": "Which neonate is MOST likely to fail CPAP therapy?",
+    "options": [
+      "Late preterm neonate with TTN",
+      "Very preterm neonate with severe RDS",
+      "Stable term neonate",
+      "Neonate with mild retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 103,
+    "question": "Which ABG finding suggests combined respiratory and metabolic acidosis?",
+    "options": [
+      "Low pH, high PaCO₂, low HCO₃",
+      "High pH, low PaCO₂, high HCO₃",
+      "Low pH, low PaCO₂, low HCO₃",
+      "High pH, high PaCO₂, high HCO₃"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 104,
+    "question": "Which ventilator adjustment MOST effectively reduces PaCO₂?",
+    "options": [
+      "Increase FiO₂",
+      "Increase respiratory rate",
+      "Increase PEEP",
+      "Decrease inspiratory time"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 105,
+    "question": "Which sign indicates ventilator-patient asynchrony?",
+    "options": [
+      "Stable vital signs",
+      "Chest wall retractions against ventilator breaths",
+      "Normal ABGs",
+      "Adequate chest rise"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 106,
+    "question": "Which neonate benefits MOST from early surfactant administration?",
+    "options": [
+      "Term neonate with pneumonia",
+      "Preterm neonate with RDS",
+      "Post-term neonate with MAS",
+      "Neonate with TTN"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 107,
+    "question": "Which clinical sign suggests surfactant therapy is effective?",
+    "options": [
+      "Improved oxygenation and decreased ventilator needs",
+      "Increased oxygen requirement",
+      "Persistent grunting",
+      "Worsening ABGs"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 108,
+    "question": "Which complication is associated with excessive oxygen administration?",
+    "options": [
+      "ROP",
+      "Hypoglycemia",
+      "Polycythemia",
+      "Hypothermia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 109,
+    "question": "Which neonate requires continuous ABG monitoring?",
+    "options": [
+      "Neonate on room air",
+      "Ventilated neonate with unstable condition",
+      "Stable neonate on CPAP",
+      "Neonate with mild tachypnea"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 110,
+    "question": "Which finding suggests air trapping during mechanical ventilation?",
+    "options": [
+      "Hyperinflated chest on X-ray",
+      "Low PaCO₂",
+      "Decreased oxygen requirement",
+      "Normal lung expansion"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 111,
+    "question": "Which ventilator mode provides the MOST lung protection in severe RDS?",
+    "options": [
+      "Volume-controlled ventilation",
+      "Pressure-controlled ventilation",
+      "High-frequency oscillatory ventilation",
+      "SIMV"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 112,
+    "question": "Which clinical sign indicates worsening BPD?",
+    "options": [
+      "Decreasing oxygen requirement",
+      "Persistent oxygen dependency beyond 36 weeks PMA",
+      "Improved lung compliance",
+      "Stable respiratory status"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 113,
+    "question": "Which neonate is MOST at risk for pulmonary air leaks?",
+    "options": [
+      "Neonate on high ventilator pressures",
+      "Neonate on room air",
+      "Stable term neonate",
+      "Neonate on nasal cannula"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 114,
+    "question": "Which intervention helps prevent volutrauma?",
+    "options": [
+      "Low tidal volume ventilation",
+      "High FiO₂",
+      "Increased inspiratory time",
+      "Frequent suctioning"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 115,
+    "question": "Which clinical sign indicates improvement in ventilation?",
+    "options": [
+      "Decreasing PaCO₂",
+      "Increasing PaCO₂",
+      "Worsening retractions",
+      "Increasing oxygen requirement"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 116,
+    "question": "Which complication is associated with prolonged high oxygen exposure?",
+    "options": [
+      "ROP",
+      "NEC",
+      "IVH",
+      "Hypocalcemia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 117,
+    "question": "Which neonate is MOST likely to require HFOV?",
+    "options": [
+      "Mild TTN",
+      "Severe RDS unresponsive to conventional ventilation",
+      "Stable preterm neonate",
+      "Post-term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 118,
+    "question": "Which sign suggests worsening oxygenation failure?",
+    "options": [
+      "Improved SpO₂",
+      "Increasing FiO₂ requirement",
+      "Stable ABGs",
+      "Normal perfusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 119,
+    "question": "Which nursing action reduces ventilator-associated pneumonia?",
+    "options": [
+      "Strict hand hygiene",
+      "Frequent reintubation",
+      "Prolonged sedation",
+      "High FiO₂"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 120,
+    "question": "Which ventilator parameter has the GREATEST effect on oxygenation?",
+    "options": [
+      "FiO₂",
+      "PEEP",
+      "Respiratory rate",
+      "Inspiratory flow"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 121,
+    "question": "Which ABG change indicates improvement in oxygenation?",
+    "options": [
+      "Increasing PaO₂",
+      "Increasing PaCO₂",
+      "Decreasing pH",
+      "Increasing HCO₃"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 122,
+    "question": "Which neonate is MOST likely to develop respiratory acidosis?",
+    "options": [
+      "Neonate with hypoventilation",
+      "Neonate with hyperventilation",
+      "Neonate on CPAP",
+      "Stable neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 123,
+    "question": "Which intervention improves ventilation-perfusion matching?",
+    "options": [
+      "Prone positioning",
+      "Supine positioning",
+      "Trendelenburg position",
+      "Frequent suctioning"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 124,
+    "question": "Which clinical sign suggests extubation readiness?",
+    "options": [
+      "Stable ABGs on minimal ventilator settings",
+      "High oxygen requirement",
+      "Frequent apnea",
+      "Poor chest expansion"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 125,
+    "question": "Which neonate requires immediate escalation of respiratory support?",
+    "options": [
+      "Mild nasal flaring",
+      "Apnea with desaturation",
+      "Stable tachypnea",
+      "Mild retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 126,
+    "question": "Which complication is MOST associated with aggressive ventilation?",
+    "options": [
+      "BPD",
+      "Hypoglycemia",
+      "Jaundice",
+      "Anemia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 127,
+    "question": "Which neonate benefits MOST from early CPAP initiation?",
+    "options": [
+      "Preterm neonate with mild-moderate RDS",
+      "Term neonate with pneumonia",
+      "Neonate with MAS",
+      "Neonate with severe apnea"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 128,
+    "question": "Which sign indicates ventilator-induced lung injury?",
+    "options": [
+      "Improving oxygenation",
+      "Worsening compliance and oxygen requirement",
+      "Stable ABGs",
+      "Normal chest X-ray"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 129,
+    "question": "Which neonate requires continuous pulse oximetry?",
+    "options": [
+      "Stable term neonate",
+      "Ventilated neonate",
+      "Neonate on room air",
+      "Neonate ready for discharge"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 130,
+    "question": "Which intervention helps reduce oxygen toxicity?",
+    "options": [
+      "Using lowest effective FiO₂",
+      "High oxygen saturation targets",
+      "Prolonged oxygen exposure",
+      "Avoiding SpO₂ monitoring"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 131,
+    "question": "Which clinical sign indicates worsening respiratory distress?",
+    "options": [
+      "Improved chest movement",
+      "Apnea",
+      "Stable SpO₂",
+      "Reduced retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 132,
+    "question": "Which neonate is MOST at risk for pulmonary hemorrhage?",
+    "options": [
+      "Extremely preterm neonate with RDS",
+      "Stable term neonate",
+      "Neonate with TTN",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 133,
+    "question": "Which ABG finding suggests respiratory alkalosis?",
+    "options": [
+      "Low PaCO₂ with high pH",
+      "High PaCO₂ with low pH",
+      "Low PaCO₂ with low pH",
+      "High PaCO₂ with high pH"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 134,
+    "question": "Which neonate benefits MOST from inhaled nitric oxide?",
+    "options": [
+      "Neonate with severe PPHN",
+      "Neonate with TTN",
+      "Neonate with RDS",
+      "Stable preterm neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 135,
+    "question": "Which sign suggests worsening ventilation-perfusion mismatch?",
+    "options": [
+      "Stable oxygen saturation",
+      "Increasing oxygen requirement",
+      "Normal ABGs",
+      "Good perfusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 136,
+    "question": "Which ventilator strategy reduces atelectrauma?",
+    "options": [
+      "Adequate PEEP",
+      "Low PEEP",
+      "High tidal volume",
+      "Rapid respiratory rate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 137,
+    "question": "Which neonate requires the MOST cautious oxygen titration?",
+    "options": [
+      "Preterm neonate",
+      "Term neonate",
+      "Post-term neonate",
+      "Macrosomic neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 138,
+    "question": "Which sign indicates ventilator synchrony?",
+    "options": [
+      "Stable vital signs",
+      "Frequent desaturation",
+      "Agitation",
+      "Poor chest rise"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 139,
+    "question": "Which intervention improves lung compliance?",
+    "options": [
+      "Surfactant administration",
+      "Fluid restriction",
+      "High FiO₂",
+      "Minimal feeding"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 140,
+    "question": "Which neonate requires immediate ABG analysis?",
+    "options": [
+      "Stable neonate on room air",
+      "Ventilated neonate with sudden deterioration",
+      "Neonate feeding well",
+      "Neonate ready for discharge"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 141,
+    "question": "Which sign suggests effective HFOV?",
+    "options": [
+      "Improved oxygenation with stable CO₂",
+      "Increasing PaCO₂",
+      "Worsening SpO₂",
+      "Poor chest vibration"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 142,
+    "question": "Which neonate should be monitored closely for ventilator complications?",
+    "options": [
+      "Neonate on minimal support",
+      "Neonate on high ventilator settings",
+      "Neonate on room air",
+      "Stable term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 143,
+    "question": "Which clinical sign suggests respiratory improvement?",
+    "options": [
+      "Reduced retractions",
+      "Increasing oxygen requirement",
+      "Frequent apnea",
+      "Rising PaCO₂"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 144,
+    "question": "Which ventilator change MOST increases mean airway pressure?",
+    "options": [
+      "Increase PEEP",
+      "Decrease respiratory rate",
+      "Decrease FiO₂",
+      "Shorten inspiratory time"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 145,
+    "question": "Which neonate requires urgent escalation to invasive ventilation?",
+    "options": [
+      "Mild tachypnea",
+      "Recurrent apnea with bradycardia",
+      "Stable CPAP",
+      "Mild retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 146,
+    "question": "Which intervention helps prevent oxygen-induced lung injury?",
+    "options": [
+      "Controlled oxygen therapy",
+      "High oxygen targets",
+      "Prolonged exposure",
+      "Avoiding monitoring"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 147,
+    "question": "Which assessment finding suggests ventilator weaning failure?",
+    "options": [
+      "Stable ABGs",
+      "Increasing work of breathing",
+      "Improved oxygenation",
+      "Good chest movement"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 148,
+    "question": "Which neonate is MOST likely to benefit from lung-protective ventilation?",
+    "options": [
+      "Very preterm neonate",
+      "Stable term neonate",
+      "Post-term neonate",
+      "Healthy late preterm neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 149,
+    "question": "Which sign indicates respiratory collapse?",
+    "options": [
+      "Tachypnea",
+      "Apnea",
+      "Nasal flaring",
+      "Chest retractions"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 150,
+    "question": "The PRIMARY objective of respiratory management in NICU is to:",
+    "options": [
+      "Normalize imaging findings",
+      "Ensure adequate gas exchange while minimizing lung injury",
+      "Reduce hospital stay",
+      "Avoid all invasive procedures"
+    ],
+    "answer": 1
+  }
+]
+

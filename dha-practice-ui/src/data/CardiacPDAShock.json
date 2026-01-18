@@ -1,0 +1,1114 @@
+[
+  {
+    "id": 1,
+    "question": "A preterm neonate has bounding pulses, wide pulse pressure, and a systolic murmur. The MOST likely diagnosis is:",
+    "options": [
+      "Ventricular septal defect",
+      "Patent ductus arteriosus",
+      "Tetralogy of Fallot",
+      "Pulmonary stenosis"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "question": "Patent ductus arteriosus (PDA) occurs due to failure of closure of the:",
+    "options": [
+      "Foramen ovale",
+      "Ductus arteriosus",
+      "Pulmonary artery",
+      "Umbilical vein"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "question": "Which neonate is MOST at risk for PDA?",
+    "options": [
+      "Term neonate",
+      "Preterm neonate",
+      "Post-term neonate",
+      "Macrosomic neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "question": "Which clinical sign suggests a hemodynamically significant PDA?",
+    "options": [
+      "Weak peripheral pulses",
+      "Bounding pulses",
+      "Bradycardia",
+      "Cyanosis on crying"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "question": "The MOST reliable investigation to confirm PDA is:",
+    "options": [
+      "Chest X-ray",
+      "Electrocardiogram",
+      "Echocardiography",
+      "Pulse oximetry"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 6,
+    "question": "Which complication is associated with untreated PDA in preterm neonates?",
+    "options": [
+      "Reduced pulmonary blood flow",
+      "Pulmonary overcirculation",
+      "Improved systemic perfusion",
+      "Polycythemia"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 7,
+    "question": "Which medication is commonly used for medical closure of PDA?",
+    "options": [
+      "Prostaglandin E1",
+      "Indomethacin",
+      "Dopamine",
+      "Furosemide"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 8,
+    "question": "A neonate with PDA is MOST likely to show which chest X-ray finding?",
+    "options": [
+      "Oligemic lung fields",
+      "Cardiomegaly with pulmonary congestion",
+      "Normal heart size",
+      "Pleural effusion"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 9,
+    "question": "Which nursing assessment finding suggests worsening PDA?",
+    "options": [
+      "Decreasing oxygen requirement",
+      "Increasing respiratory distress",
+      "Stable urine output",
+      "Normal capillary refill"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "question": "Which intervention helps reduce the effects of PDA?",
+    "options": [
+      "Increased fluid administration",
+      "Fluid restriction",
+      "High oxygen concentration",
+      "Frequent suctioning"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 11,
+    "question": "A neonate presents with cyanosis unresponsive to oxygen therapy. The MOST likely cause is:",
+    "options": [
+      "Respiratory distress syndrome",
+      "Congenital heart disease",
+      "Transient tachypnea",
+      "Anemia"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 12,
+    "question": "Which congenital heart defect is characterized by decreased pulmonary blood flow?",
+    "options": [
+      "PDA",
+      "Ventricular septal defect",
+      "Tetralogy of Fallot",
+      "Atrial septal defect"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 13,
+    "question": "Which clinical sign is MOST indicative of neonatal heart failure?",
+    "options": [
+      "Poor feeding",
+      "Tachycardia",
+      "Hepatomegaly",
+      "All of the above"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 14,
+    "question": "Which vital sign change is an EARLY indicator of neonatal shock?",
+    "options": [
+      "Hypotension",
+      "Tachycardia",
+      "Bradycardia",
+      "Decreased blood pressure"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 15,
+    "question": "Normal capillary refill time in neonates is:",
+    "options": [
+      "<1 second",
+      "<2 seconds",
+      "<3 seconds",
+      "<4 seconds"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "question": "Which assessment finding suggests poor systemic perfusion?",
+    "options": [
+      "Warm extremities",
+      "Delayed capillary refill",
+      "Normal urine output",
+      "Pink skin color"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 17,
+    "question": "Which sign indicates compensated shock in a neonate?",
+    "options": [
+      "Normal blood pressure with tachycardia",
+      "Hypotension",
+      "Bradycardia",
+      "Cardiac arrest"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "question": "The MOST common cause of shock in neonates is:",
+    "options": [
+      "Cardiogenic shock",
+      "Septic shock",
+      "Hypovolemic shock",
+      "Neurogenic shock"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "question": "Which laboratory finding supports a diagnosis of shock?",
+    "options": [
+      "Normal lactate",
+      "Elevated serum lactate",
+      "Normal ABGs",
+      "High hemoglobin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "question": "Which intervention is the FIRST priority in neonatal shock?",
+    "options": [
+      "Administer antibiotics",
+      "Secure airway and breathing",
+      "Give diuretics",
+      "Restrict fluids"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 21,
+    "question": "Which fluid is MOST appropriate for initial volume resuscitation in neonatal shock?",
+    "options": [
+      "5% dextrose",
+      "Normal saline",
+      "Albumin",
+      "Packed red blood cells"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "question": "Which sign indicates fluid overload during shock management?",
+    "options": [
+      "Improved perfusion",
+      "Pulmonary edema",
+      "Increased urine output",
+      "Warm extremities"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "question": "Which medication is commonly used as an inotrope in neonatal shock?",
+    "options": [
+      "Dopamine",
+      "Furosemide",
+      "Indomethacin",
+      "Caffeine"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 24,
+    "question": "Which sign suggests cardiogenic shock?",
+    "options": [
+      "Warm extremities",
+      "Hepatomegaly",
+      "Bounding pulses",
+      "Increased urine output"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "question": "Which assessment finding indicates improvement in shock?",
+    "options": [
+      "Decreased urine output",
+      "Normal capillary refill",
+      "Persistent tachycardia",
+      "Hypotension"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "question": "Which neonate is MOST at risk for cardiogenic shock?",
+    "options": [
+      "Healthy term neonate",
+      "Neonate with congenital heart disease",
+      "Post-term neonate",
+      "Neonate with TTN"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "question": "Which investigation helps differentiate cardiac from respiratory causes of cyanosis?",
+    "options": [
+      "Chest X-ray",
+      "Echocardiography",
+      "Pulse oximetry",
+      "CBC"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "question": "Which sign indicates worsening cardiac output?",
+    "options": [
+      "Normal urine output",
+      "Decreased urine output",
+      "Warm extremities",
+      "Pink skin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 29,
+    "question": "Which neonate requires prostaglandin E1 infusion?",
+    "options": [
+      "Neonate with PDA needing closure",
+      "Neonate with duct-dependent congenital heart disease",
+      "Neonate with septic shock",
+      "Neonate with TTN"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 30,
+    "question": "Which complication is associated with prolonged prostaglandin E1 therapy?",
+    "options": [
+      "Apnea",
+      "Hypertension",
+      "Polycythemia",
+      "Hyperglycemia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 31,
+    "question": "Which sign suggests duct-dependent systemic circulation?",
+    "options": [
+      "Cyanosis improving with oxygen",
+      "Sudden collapse after ductal closure",
+      "Normal pulses",
+      "Stable oxygen saturation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "question": "Which finding indicates adequate cardiac output?",
+    "options": [
+      "Delayed capillary refill",
+      "Normal urine output",
+      "Cool extremities",
+      "Hypotension"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 33,
+    "question": "Which neonate is MOST vulnerable to septic shock?",
+    "options": [
+      "Term neonate",
+      "Preterm neonate",
+      "Post-term neonate",
+      "Macrosomic neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 34,
+    "question": "Which intervention helps prevent worsening heart failure in neonates?",
+    "options": [
+      "Increased fluid intake",
+      "Fluid restriction",
+      "High oxygen concentration",
+      "Frequent feeding"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 35,
+    "question": "Which clinical sign suggests worsening heart failure?",
+    "options": [
+      "Good feeding",
+      "Increasing respiratory distress",
+      "Normal urine output",
+      "Stable weight"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "question": "Which sign suggests hypovolemic shock?",
+    "options": [
+      "Bounding pulses",
+      "Delayed capillary refill with low blood pressure",
+      "Hepatomegaly",
+      "Pulmonary edema"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 37,
+    "question": "Which laboratory value indicates poor tissue perfusion?",
+    "options": [
+      "Normal lactate",
+      "Elevated lactate",
+      "Normal pH",
+      "High hemoglobin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 38,
+    "question": "Which neonate requires urgent cardiology consultation?",
+    "options": [
+      "Mild murmur with no symptoms",
+      "Cyanosis unresponsive to oxygen",
+      "Transient tachypnea",
+      "Physiological murmur"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "question": "Which sign indicates improvement in heart failure?",
+    "options": [
+      "Decreasing urine output",
+      "Improved feeding tolerance",
+      "Persistent tachycardia",
+      "Worsening respiratory distress"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 40,
+    "question": "Which intervention reduces myocardial workload?",
+    "options": [
+      "High fluid intake",
+      "Afterload reduction",
+      "Increased oxygen demand",
+      "Frequent handling"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 41,
+    "question": "Which neonate is MOST at risk for circulatory collapse?",
+    "options": [
+      "Stable term neonate",
+      "Neonate with duct-dependent heart disease",
+      "Neonate with mild PDA",
+      "Post-term neonate"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 42,
+    "question": "Which sign suggests worsening shock despite treatment?",
+    "options": [
+      "Improving capillary refill",
+      "Persistent metabolic acidosis",
+      "Increasing urine output",
+      "Stable vital signs"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 43,
+    "question": "Which neonate benefits MOST from early fluid resuscitation?",
+    "options": [
+      "Cardiogenic shock",
+      "Hypovolemic shock",
+      "Fluid overload",
+      "Pulmonary edema"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 44,
+    "question": "Which clinical sign indicates ductal closure in PDA?",
+    "options": [
+      "Bounding pulses",
+      "Narrow pulse pressure",
+      "Wide pulse pressure",
+      "Continuous murmur"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 45,
+    "question": "Which finding suggests improvement in PDA?",
+    "options": [
+      "Decreasing murmur intensity",
+      "Increasing respiratory distress",
+      "Worsening cardiomegaly",
+      "Increasing oxygen requirement"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 46,
+    "question": "Which neonate requires surgical PDA ligation?",
+    "options": [
+      "Small PDA with no symptoms",
+      "Hemodynamically significant PDA unresponsive to medical therapy",
+      "Term neonate with mild murmur",
+      "PDA improving spontaneously"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 47,
+    "question": "Which sign suggests cardiogenic shock rather than septic shock?",
+    "options": [
+      "Warm extremities",
+      "Hepatomegaly",
+      "Fever",
+      "Elevated CRP"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 48,
+    "question": "Which intervention is MOST important during acute circulatory collapse?",
+    "options": [
+      "Delay intervention until diagnosis confirmed",
+      "Immediate airway, breathing, circulation support",
+      "Fluid restriction",
+      "Stop all medications"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 49,
+    "question": "Which assessment finding indicates adequate shock management?",
+    "options": [
+      "Improved capillary refill and urine output",
+      "Persistent metabolic acidosis",
+      "Hypotension",
+      "Poor perfusion"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 50,
+    "question": "The PRIMARY goal in managing neonatal shock is to:",
+    "options": [
+      "Normalize laboratory values",
+      "Restore adequate tissue perfusion and oxygen delivery",
+      "Reduce hospital stay",
+      "Avoid medications"
+    ],
+    "answer": 1
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": 51,
+    "question": "Which early sign indicates decreased cardiac output in a neonate?",
+    "options": [
+      "Bounding pulses",
+      "Decreased urine output",
+      "Warm extremities",
+      "Pink skin color"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 52,
+    "question": "A neonate with duct-dependent heart disease deteriorates when prostaglandin infusion is stopped due to:",
+    "options": [
+      "Pulmonary infection",
+      "Closure of ductus arteriosus",
+      "Fluid overload",
+      "Electrolyte imbalance"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 53,
+    "question": "Which clinical sign MOST strongly suggests cardiogenic shock?",
+    "options": [
+      "Warm extremities",
+      "Hepatomegaly",
+      "High urine output",
+      "Bounding pulses"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 54,
+    "question": "Which parameter BEST reflects systemic perfusion in neonates?",
+    "options": [
+      "Heart rate",
+      "Urine output",
+      "Blood pressure",
+      "Oxygen saturation"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 55,
+    "question": "Which ABG finding indicates poor tissue perfusion?",
+    "options": [
+      "Normal lactate",
+      "Elevated lactate",
+      "Normal PaCO₂",
+      "High PaO₂"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 56,
+    "question": "Which neonate is MOST at risk for hypotensive shock?",
+    "options": [
+      "Neonate with sepsis",
+      "Healthy term neonate",
+      "Post-term neonate",
+      "Neonate with TTN"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 57,
+    "question": "Which intervention improves myocardial contractility in neonates?",
+    "options": [
+      "Dopamine infusion",
+      "Fluid restriction",
+      "Diuretics alone",
+      "Sedation"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 58,
+    "question": "Which clinical feature differentiates septic shock from cardiogenic shock?",
+    "options": [
+      "Hepatomegaly",
+      "Warm extremities in early phase",
+      "Poor urine output",
+      "Delayed capillary refill"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 59,
+    "question": "Which sign indicates worsening myocardial function?",
+    "options": [
+      "Improved feeding",
+      "Persistent tachycardia",
+      "Normal capillary refill",
+      "Adequate urine output"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 60,
+    "question": "Which neonate requires cautious fluid administration?",
+    "options": [
+      "Hypovolemic shock",
+      "Cardiogenic shock",
+      "Dehydration",
+      "Blood loss"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 61,
+    "question": "Which investigation BEST evaluates myocardial function in neonates?",
+    "options": [
+      "Chest X-ray",
+      "Echocardiography",
+      "Electrocardiogram",
+      "Pulse oximetry"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 62,
+    "question": "Which clinical sign suggests worsening PDA shunt?",
+    "options": [
+      "Narrow pulse pressure",
+      "Increasing respiratory distress",
+      "Decreased oxygen requirement",
+      "Stable feeding"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 63,
+    "question": "Which medication reduces preload in neonatal heart failure?",
+    "options": [
+      "Furosemide",
+      "Dopamine",
+      "Prostaglandin",
+      "Adrenaline"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 64,
+    "question": "Which finding suggests improvement in circulatory status?",
+    "options": [
+      "Improved capillary refill",
+      "Persistent acidosis",
+      "Decreasing urine output",
+      "Hypotension"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 65,
+    "question": "Which neonate is MOST at risk for low cardiac output syndrome?",
+    "options": [
+      "Neonate post-cardiac surgery",
+      "Stable term neonate",
+      "Neonate with TTN",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 66,
+    "question": "Which sign suggests fluid overload in a neonate?",
+    "options": [
+      "Pulmonary edema",
+      "Sunken fontanelle",
+      "Poor skin turgor",
+      "Decreased weight"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 67,
+    "question": "Which neonate requires urgent volume resuscitation?",
+    "options": [
+      "Cardiogenic shock",
+      "Hypovolemic shock",
+      "Pulmonary edema",
+      "Heart failure"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 68,
+    "question": "Which laboratory value indicates worsening shock?",
+    "options": [
+      "Normal lactate",
+      "Rising lactate",
+      "Normal pH",
+      "Improving ABGs"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 69,
+    "question": "Which sign indicates effective inotropic support?",
+    "options": [
+      "Improved urine output",
+      "Persistent tachycardia",
+      "Worsening perfusion",
+      "Hypotension"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 70,
+    "question": "Which neonate is MOST likely to have duct-dependent pulmonary circulation?",
+    "options": [
+      "Tetralogy of Fallot",
+      "Ventricular septal defect",
+      "Atrial septal defect",
+      "PDA"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 71,
+    "question": "Which clinical sign suggests closure of ductus arteriosus?",
+    "options": [
+      "Bounding pulses",
+      "Narrow pulse pressure",
+      "Wide pulse pressure",
+      "Continuous murmur"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 72,
+    "question": "Which neonate requires prostaglandin infusion to maintain systemic circulation?",
+    "options": [
+      "Coarctation of aorta",
+      "Ventricular septal defect",
+      "Atrial septal defect",
+      "Small PDA"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 73,
+    "question": "Which sign indicates worsening systemic hypoperfusion?",
+    "options": [
+      "Warm extremities",
+      "Oliguria",
+      "Normal capillary refill",
+      "Pink skin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 74,
+    "question": "Which neonate is MOST at risk for septic shock?",
+    "options": [
+      "Preterm neonate",
+      "Healthy term neonate",
+      "Post-term neonate",
+      "Macrosomic neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 75,
+    "question": "Which clinical sign suggests improved cardiac output?",
+    "options": [
+      "Improved feeding tolerance",
+      "Persistent tachycardia",
+      "Delayed capillary refill",
+      "Low urine output"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 76,
+    "question": "Which medication is commonly used to increase systemic vascular resistance in neonatal shock?",
+    "options": [
+      "Dopamine",
+      "Dobutamine",
+      "Furosemide",
+      "Indomethacin"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 77,
+    "question": "Which sign indicates worsening cardiogenic shock?",
+    "options": [
+      "Warm extremities",
+      "Progressive hepatomegaly",
+      "Normal urine output",
+      "Stable blood pressure"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 78,
+    "question": "Which neonate requires echocardiography urgently?",
+    "options": [
+      "Cyanosis unresponsive to oxygen",
+      "Transient tachypnea",
+      "Physiological murmur",
+      "Stable preterm neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 79,
+    "question": "Which finding suggests improvement after PDA treatment?",
+    "options": [
+      "Reduced respiratory distress",
+      "Worsening murmur",
+      "Increasing oxygen need",
+      "Persistent cardiomegaly"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 80,
+    "question": "Which neonate requires strict fluid monitoring?",
+    "options": [
+      "Neonate with heart failure",
+      "Healthy term neonate",
+      "Neonate with TTN",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 81,
+    "question": "Which sign suggests myocardial ischemia in neonates?",
+    "options": [
+      "ST segment changes",
+      "Normal ECG",
+      "Improved perfusion",
+      "Adequate urine output"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 82,
+    "question": "Which neonate is MOST at risk for hypotension after PDA closure?",
+    "options": [
+      "Preterm neonate",
+      "Term neonate",
+      "Post-term neonate",
+      "Macrosomic neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 83,
+    "question": "Which intervention improves preload in hypovolemic shock?",
+    "options": [
+      "Fluid bolus",
+      "Diuretics",
+      "Vasodilators",
+      "Fluid restriction"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 84,
+    "question": "Which sign indicates improved tissue perfusion?",
+    "options": [
+      "Improved capillary refill",
+      "Persistent acidosis",
+      "Decreased urine output",
+      "Cool extremities"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 85,
+    "question": "Which neonate requires continuous blood pressure monitoring?",
+    "options": [
+      "Neonate in shock",
+      "Stable term neonate",
+      "Neonate on room air",
+      "Neonate feeding well"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 86,
+    "question": "Which sign suggests worsening low cardiac output syndrome?",
+    "options": [
+      "Stable vitals",
+      "Rising lactate",
+      "Improved feeding",
+      "Adequate urine output"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 87,
+    "question": "Which neonate is MOST at risk for myocardial dysfunction?",
+    "options": [
+      "Neonate with asphyxia",
+      "Healthy term neonate",
+      "Post-term neonate",
+      "Neonate with TTN"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 88,
+    "question": "Which clinical sign suggests fluid responsiveness?",
+    "options": [
+      "Improved capillary refill after bolus",
+      "Worsening respiratory distress",
+      "Pulmonary edema",
+      "Decreasing oxygen saturation"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 89,
+    "question": "Which neonate requires cautious use of inotropes?",
+    "options": [
+      "Neonate with cardiogenic shock",
+      "Healthy term neonate",
+      "Neonate with TTN",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 90,
+    "question": "Which sign suggests adequate response to shock management?",
+    "options": [
+      "Improved urine output",
+      "Persistent acidosis",
+      "Hypotension",
+      "Delayed capillary refill"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 91,
+    "question": "Which neonate requires early cardiology referral?",
+    "options": [
+      "Persistent murmur with symptoms",
+      "Physiological murmur",
+      "Transient tachypnea",
+      "Stable late preterm neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 92,
+    "question": "Which sign suggests worsening heart failure?",
+    "options": [
+      "Decreasing respiratory distress",
+      "Poor feeding",
+      "Stable weight",
+      "Normal urine output"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 93,
+    "question": "Which neonate is MOST likely to require afterload reduction?",
+    "options": [
+      "Neonate with heart failure",
+      "Healthy term neonate",
+      "Neonate with TTN",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 94,
+    "question": "Which sign indicates improvement in PDA-related heart failure?",
+    "options": [
+      "Improved feeding",
+      "Increasing oxygen need",
+      "Worsening murmur",
+      "Persistent tachycardia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 95,
+    "question": "Which neonate requires urgent fluid resuscitation?",
+    "options": [
+      "Hypovolemic shock",
+      "Cardiogenic shock",
+      "Pulmonary edema",
+      "Heart failure"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 96,
+    "question": "Which assessment finding indicates effective shock reversal?",
+    "options": [
+      "Improved capillary refill and urine output",
+      "Persistent hypotension",
+      "Elevated lactate",
+      "Poor perfusion"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 97,
+    "question": "Which neonate is MOST at risk for circulatory collapse?",
+    "options": [
+      "Neonate with duct-dependent heart disease",
+      "Stable term neonate",
+      "Neonate with mild PDA",
+      "Post-term neonate"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 98,
+    "question": "Which sign suggests worsening shock despite treatment?",
+    "options": [
+      "Improved urine output",
+      "Persistent metabolic acidosis",
+      "Stable blood pressure",
+      "Warm extremities"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 99,
+    "question": "Which intervention MOST improves oxygen delivery in shock?",
+    "options": [
+      "Restore adequate cardiac output",
+      "Increase oxygen concentration only",
+      "Restrict fluids",
+      "Delay inotrope use"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 100,
+    "question": "The PRIMARY goal in managing neonatal cardiac shock is to:",
+    "options": [
+      "Normalize ECG",
+      "Restore adequate tissue perfusion",
+      "Reduce hospital stay",
+      "Avoid medications"
+    ],
+    "answer": 1
+  }
+]
