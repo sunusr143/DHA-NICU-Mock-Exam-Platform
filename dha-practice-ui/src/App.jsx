@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Exam from "./Exam";
 import Result from "./Result";
-import { allQuestions } from "./data/allQuestions";
+import allQuestions from "./data/allQuestions.json";
 import { getMockExam } from "./utils/getMockExam";
 
 export default function App() {

@@ -53,6 +53,13 @@ export default function Result({ result }) {
                 Correct answer: {question.options[question.answer]}
               </p>
             )}
+
+            {/* ✅ EXPLANATION ADDED — NOTHING ELSE CHANGED */}
+            {question.explanation && (
+              <p style={{ marginTop: "6px", fontStyle: "italic" }}>
+                <strong>Explanation:</strong> {question.explanation}
+              </p>
+            )}
           </div>
         );
       })}
